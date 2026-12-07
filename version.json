@@ -1,10 +1,8 @@
 {
     "$schema": "./version.schema.json",
     "appVersion": "1.5.90",
-    "buildId": "2026-11-11-v31172-snack-solution-meprice",
-    "buildTime": "2026-11-11T14:30:00Z",
-    "buildId": "2026-11-12-v31173-pricepct-tiers-actual-price",
-    "buildTime": "2026-11-12T02:50:00Z",
+    "buildId": "2026-12-07-quotation-price-limits",
+    "buildTime": "2026-12-07T02:02:15Z",
     "productsVersion": "2026-11-04-001",
     "productDatabase": {
         "availableThrough": "11-2026",
@@ -26,6 +24,10 @@
     "channel": "stable",
     "releaseNotes": {
         "zh-HK": [
+            "報價單按所選 Band Price 限制加價最多 99%、折扣最多 99.90%。超限會顯示最高或最低可用單價，修正後先可以匯出。",
+            "CSV 資料夾載入加咗逾時處理。讀取失敗可以重試或重設資料夾設定。",
+            "新增「新舊 Code 轉換客戶」報表，可按購買紀錄找出待轉換客戶，匯出 Excel 同每戶口嘅 CMC CSV。",
+            "Consumption Report 統一用 Sales History 數據，未開票 MTD 獨立顯示，比較設定直接列出兩段期間。",
             "由歷史訂單加入報價（11 個入口，連過去單價提示）一律用最近一張訂單嘅實際單價，唔再將幾張單／幾個月混埋平均；唔再加 -TOTAL 混算總計行",
             "Snack Package 載入模板時同產品資料庫對比：自動列出同類（Sub-Category／Category／Family／Section）但模板未有嘅產品補充入模板，可逐項揀；冇成本／冇售價產品可選擇包括；可複製或匯出 Excel",
             "載入模板亦會列出成本／售價同資料庫唔同嘅項目（可更新），以及資料庫已冇（可能停售）嘅產品（可移除或保留標記）",
@@ -40,6 +42,10 @@
             "忘記密碼改為「抹除並重設」：抹除密碼、「記住呢部電腦」及資料夾連結（已載入資料、草稿唔受影響），再設新密碼（可唔設）及重新揀資料夾；使用教學新增「反推定價（◎）」"
         ],
         "en": [
+            "Quotation prices allow up to a 99% increase or a 99.90% discount against the selected band price. Out-of-range rows show the allowed maximum or minimum and must be corrected before export.",
+            "CSV folder loading now times out with options to retry or reset folder settings if it cannot finish.",
+            "The new item code conversion report identifies customers from purchase history and exports Excel and per-account CMC CSV files.",
+            "Consumption Report uses the same Sales History data, displays uninvoiced MTD separately and shows both date ranges when setting up a comparison.",
             "Adding from order history (all 11 entry points, incl. the past-price hint) now uses the latest order’s actual unit price instead of averaging orders or months; the mixed “-TOTAL” line is gone",
             "Snack Package: loading a template now compares it with the product database and suggests same-category items it lacks (pick per item, optional no-price items, copy / Excel export)",
             "Template load also lists cost / price differences (update optional) and template items no longer in the database (remove or keep flagged)",
