@@ -3,13 +3,13 @@
     "appVersion": "1.5.90",
     "buildId": "2026-12-07-quotation-price-limits",
     "buildTime": "2026-12-07T02:02:15Z",
-    "productsVersion": "2026-11-04-001",
+    "productsVersion": "2026-12-08-001",
     "productDatabase": {
-        "availableThrough": "11-2026",
-        "releasedOn": "2026-11-03",
+        "availableThrough": "12-2026",
+        "releasedOn": "2026-12-08",
         "downloads": {
-            "fullYear": "https://lyreco-my.sharepoint.com/:x:/p/chchan/IQARRfB7UH-DRbb7-lIfoGyWAUm6CmTonRiOG252baMIDC0?e=gd1OAd",
-            "currentMonth": "https://lyreco-my.sharepoint.com/:x:/p/chchan/IQABsdWrNVJUTq9pvA1-j2RXAcsQClxYN5IQ1HUp238uFPw?e=ZLo4Oh"
+            "fullYear": "https://lyreco-my.sharepoint.com/:x:/p/chchan/IQBJRnf3AS_WRbksDnh8rtysAa_r9Oxe2Lel6_LN7alwRks?e=imB7Re",
+            "currentMonth": "https://lyreco-my.sharepoint.com/:x:/p/chchan/IQC_2Dezs8_OTrzgidrSb3kVAd52trNHWJTjlBhQhR_cECA?e=ZOqOoM"
         }
     },
     "paymentMethods": {
@@ -61,5 +61,5 @@
         ]
     },
     "releaseUrl": "https://github.com/35six7net/quotationapp/releases",
-    "stockVersion": "2026-11-04-001"
+    "stockVersion": "2026-12-08-001"
 }
