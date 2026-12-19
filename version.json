@@ -1,8 +1,8 @@
 {
     "$schema": "./version.schema.json",
-    "appVersion": "1.5.90",
-    "buildId": "2026-12-07-quotation-price-limits",
-    "buildTime": "2026-12-07T02:02:15Z",
+    "appVersion": "1.5.91",
+    "buildId": "2026-12-19-quotation-weekdays",
+    "buildTime": "2026-12-19T07:51:46Z",
     "productsVersion": "2026-12-08-001",
     "productDatabase": {
         "availableThrough": "12-2026",
@@ -24,6 +24,12 @@
     "channel": "stable",
     "releaseNotes": {
         "zh-HK": [
+            "定期訂單支援每週或隔週多選送貨日，亦可揀每月第一至第五個或最後一個指定星期幾。可保留假期、跳過或順延至下一個工作日。",
+            "匯出前會檢查產品、數量、Pack Of、單價、行金額及有效期。撳提示可直接修改，未完成嘅報價仍可儲存草稿。",
+            "單價欄會提示低於成本或折後低於成本。可設定利潤率提醒，零單價當免費項目處理，確認後可以匯出。",
+            "產品清單新增復原、重做及資料檢查。可整批復原新增貨品、核對產品及存貨日期，亦可直接跳到缺少成本嘅行。",
+            "大型報價分批處理新增行及價格提示，批量刪除更快。多個分頁修改同一草稿時，較舊分頁嘅改動會另存備份。",
+            "匯出報價同附件共用同一份快照，PDF 保留匯出時嘅定期訂單日期。空白預留行保留喺獨立草稿，匯出文件會略過。",
             "報價單按所選 Band Price 限制加價最多 99%、折扣最多 99.90%。超限會顯示最高或最低可用單價，修正後先可以匯出。",
             "CSV 資料夾載入加咗逾時處理。讀取失敗可以重試或重設資料夾設定。",
             "新增「新舊 Code 轉換客戶」報表，可按購買紀錄找出待轉換客戶，匯出 Excel 同每戶口嘅 CMC CSV。",
@@ -42,6 +48,12 @@
             "忘記密碼改為「抹除並重設」：抹除密碼、「記住呢部電腦」及資料夾連結（已載入資料、草稿唔受影響），再設新密碼（可唔設）及重新揀資料夾；使用教學新增「反推定價（◎）」"
         ],
         "en": [
+            "Scheduled orders support multiple delivery days every week or every other week, plus the first to fifth or last weekday of a month. Keep, skip or move holiday deliveries.",
+            "Before export, check items, quantities, pack sizes, prices, line totals and expiry. Select an issue to edit the field or save an unfinished draft.",
+            "Price fields flag prices below cost, including after discounts. Set a margin alert and confirm free items before exporting.",
+            "Undo or redo row changes and bulk additions. Data Check shows product and stock dates and links to items with missing costs.",
+            "Large quotations now process new rows and price hints in batches with faster bulk deletion. When tabs edit the same draft, changes from an older tab are saved as a backup.",
+            "Exported quotations and attachments use a shared snapshot. The PDF keeps the delivery schedule at export time. Blank rows stay in standalone drafts and are omitted from exported files.",
             "Quotation prices allow up to a 99% increase or a 99.90% discount against the selected band price. Out-of-range rows show the allowed maximum or minimum and must be corrected before export.",
             "CSV folder loading now times out with options to retry or reset folder settings if it cannot finish.",
             "The new item code conversion report identifies customers from purchase history and exports Excel and per-account CMC CSV files.",
