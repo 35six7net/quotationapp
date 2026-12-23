@@ -1,8 +1,8 @@
 {
     "$schema": "./version.schema.json",
-    "appVersion": "1.5.91",
-    "buildId": "2026-12-19-quotation-weekdays",
-    "buildTime": "2026-12-19T07:51:46Z",
+    "appVersion": "1.5.92",
+    "buildId": "2026-12-23-remote-config",
+    "buildTime": "2026-12-23T08:33:14Z",
     "productsVersion": "2026-12-08-001",
     "productDatabase": {
         "availableThrough": "12-2026",
@@ -24,54 +24,435 @@
     "channel": "stable",
     "releaseNotes": {
         "zh-HK": [
+            "撳工具列放大鏡，或按 Mac ⌘ K／Windows Ctrl K 快速搜尋客戶。搜尋欄留空會顯示今次開頁後最近揀過嘅 5 位客戶。",
+            "切換或新增客戶前，如已有客戶或貨品資料，系統會先請你確認。切換後唔會自動重新定價，請核對價格、折扣同付款條款。",
+            "收合客戶資料卡後，撳「歷史訂單」就可以翻查該帳戶嘅訂單。手機版撳時鐘圖示，睇完毋須再收合資料卡。",
+            "確認視窗預設揀「取消」，刪除、清空同重設按鈕以紅色標示。輸入有誤時，欄位下方會顯示修正提示。",
+            "右下角通知可以手動關閉，滑鼠停留時會暫停倒數。啟動進度按實際完成嘅步驟顯示。",
+            "公司資料、常用連結、付款及送貨選項、EDM 範本等預設值可遠端更新，毋須重新整理頁面。離線時可沿用上次有效設定。",
+            "運費門檻、收費、備註同報價條款可一併更新。處理中嘅報價會保留原有政策，新版儲存嘅草稿亦會記低當時嘅運費同條款。",
+            "平台可按日期顯示公告同維護通知。付款 QR 碼更新前會檢查付款指南及 PayMe 網址，並驗證 FPS 資料格式同校驗碼。",
+            "開啟自動儲存後，主要欄位停止輸入 3 秒就會嘗試儲存。還原草稿會保留報價日期、有效期同群組收合狀態。",
             "定期訂單支援每週或隔週多選送貨日，亦可揀每月第一至第五個或最後一個指定星期幾。可保留假期、跳過或順延至下一個工作日。",
             "匯出前會檢查產品、數量、Pack Of、單價、行金額及有效期。撳提示可直接修改，未完成嘅報價仍可儲存草稿。",
             "單價欄會提示低於成本或折後低於成本。可設定利潤率提醒，零單價當免費項目處理，確認後可以匯出。",
             "產品清單新增復原、重做及資料檢查。可整批復原新增貨品、核對產品及存貨日期，亦可直接跳到缺少成本嘅行。",
             "大型報價分批處理新增行及價格提示，批量刪除更快。多個分頁修改同一草稿時，較舊分頁嘅改動會另存備份。",
-            "匯出報價同附件共用同一份快照，PDF 保留匯出時嘅定期訂單日期。空白預留行保留喺獨立草稿，匯出文件會略過。",
-            "報價單按所選 Band Price 限制加價最多 99%、折扣最多 99.90%。超限會顯示最高或最低可用單價，修正後先可以匯出。",
-            "CSV 資料夾載入加咗逾時處理。讀取失敗可以重試或重設資料夾設定。",
-            "新增「新舊 Code 轉換客戶」報表，可按購買紀錄找出待轉換客戶，匯出 Excel 同每戶口嘅 CMC CSV。",
-            "Consumption Report 統一用 Sales History 數據，未開票 MTD 獨立顯示，比較設定直接列出兩段期間。",
-            "由歷史訂單加入報價（11 個入口，連過去單價提示）一律用最近一張訂單嘅實際單價，唔再將幾張單／幾個月混埋平均；唔再加 -TOTAL 混算總計行",
-            "Snack Package 載入模板時同產品資料庫對比：自動列出同類（Sub-Category／Category／Family／Section）但模板未有嘅產品補充入模板，可逐項揀；冇成本／冇售價產品可選擇包括；可複製或匯出 Excel",
-            "載入模板亦會列出成本／售價同資料庫唔同嘅項目（可更新），以及資料庫已冇（可能停售）嘅產品（可移除或保留標記）",
-            "管理 Customer Solution 全新介面：卡片清單、搜尋、左右兩欄編輯、即時匹配數；新增關鍵字（例如 fruit）、排除關鍵字／Item Code，預覽表可直接剔走或剔返",
-            "mePrice 設置改版：對照表只填「由」同「目標」（自動接駁冇空隙）、即時驗證、曲線圖、試算實際 mePrice、全部 ±1pp、未保存提示",
-            "下載客戶庫／產品庫可直接存入 CSV 資料夾（backup 子資料夾）、另存為或瀏覽器下載；檔名加日期唔會覆蓋",
-            "反推定價「售價 ±%」新增分段模式：按對 Band 價 ±%（行內單價下面嗰個 %）分段，每段各自減價或加價；唔使撳掣自動列出範圍（用實際最低／最高），減價加價分開計，可揀只減價或只加價",
-            "分段 % 每段顯示 Margin（現 → 新）；自動分段按行金額計最貼近嘅 %，唔會跌穿 Band、照顧 Margin 封底，「同 Band 價嘅差距」用收窄 1/4／一半／3/4／全部揀；反推定價視窗可捲動，預覽行數多咗",
-            "反推定價新增「📈 售價 ±%」：每行售價按同一 % 直接加／減（例：+25%、−10%），可按現有售價或 Band 參考價計，預設有封底保護",
-            "反推定價新增「🗂 Section Margin」：按產品 Section 填目標 margin（例：1 → 30%、2 → 40%、5 → 15%），售價直接 = 成本 ÷ (1 − margin%)，設定會記住",
-            "CSV 資料夾自動載入取消預設密碼：預設冇密碼，開平台直接載入；想要密碼可喺「📂 資料夾載入」自行設定、更改或移除（仍用舊預設密碼嘅設定會自動移除）",
-            "忘記密碼改為「抹除並重設」：抹除密碼、「記住呢部電腦」及資料夾連結（已載入資料、草稿唔受影響），再設新密碼（可唔設）及重新揀資料夾；使用教學新增「反推定價（◎）」"
+            "匯出報價同附件共用同一份快照，PDF 保留匯出時嘅定期訂單日期。空白預留行保留喺獨立草稿，匯出文件會略過。"
         ],
         "en": [
+            "Click the magnifying glass or press ⌘ K on Mac or Ctrl K on Windows to search for customers. Leave the box blank to see up to five recent customers from this session.",
+            "Confirm before switching or adding a customer when customer or product details are present. Prices stay unchanged, so check prices, discounts and payment terms after switching.",
+            "Open order history from the collapsed customer card using Order History or the clock icon on mobile. The card stays collapsed when you close the window.",
+            "Confirmation dialogs focus on Cancel by default. Delete, clear and reset buttons appear in red. Input errors appear below the relevant field.",
+            "Dismiss notifications manually or hover to pause the countdown. Startup progress now reflects completed steps.",
+            "Company details, useful links, payment and delivery options, and email templates can update without a page refresh. The last valid settings remain available offline.",
+            "Freight thresholds, charges, remarks and terms can update together. Quotes in progress and drafts saved in this version retain their freight policy and terms.",
+            "Platform announcements and maintenance notices can be scheduled by date. Payment QR updates now check the guide and PayMe URLs as well as the FPS payload format and checksum.",
+            "With autosave enabled, the app tries to save three seconds after you stop editing key fields. Restoring a draft preserves the quotation date, expiry date and collapsed groups.",
             "Scheduled orders support multiple delivery days every week or every other week, plus the first to fifth or last weekday of a month. Keep, skip or move holiday deliveries.",
             "Before export, check items, quantities, pack sizes, prices, line totals and expiry. Select an issue to edit the field or save an unfinished draft.",
             "Price fields flag prices below cost, including after discounts. Set a margin alert and confirm free items before exporting.",
             "Undo or redo row changes and bulk additions. Data Check shows product and stock dates and links to items with missing costs.",
             "Large quotations now process new rows and price hints in batches with faster bulk deletion. When tabs edit the same draft, changes from an older tab are saved as a backup.",
-            "Exported quotations and attachments use a shared snapshot. The PDF keeps the delivery schedule at export time. Blank rows stay in standalone drafts and are omitted from exported files.",
-            "Quotation prices allow up to a 99% increase or a 99.90% discount against the selected band price. Out-of-range rows show the allowed maximum or minimum and must be corrected before export.",
-            "CSV folder loading now times out with options to retry or reset folder settings if it cannot finish.",
-            "The new item code conversion report identifies customers from purchase history and exports Excel and per-account CMC CSV files.",
-            "Consumption Report uses the same Sales History data, displays uninvoiced MTD separately and shows both date ranges when setting up a comparison.",
-            "Adding from order history (all 11 entry points, incl. the past-price hint) now uses the latest order’s actual unit price instead of averaging orders or months; the mixed “-TOTAL” line is gone",
-            "Snack Package: loading a template now compares it with the product database and suggests same-category items it lacks (pick per item, optional no-price items, copy / Excel export)",
-            "Template load also lists cost / price differences (update optional) and template items no longer in the database (remove or keep flagged)",
-            "Customer Solutions redesigned: card list, search, two-column editor, live match counts; new keyword (e.g. fruit) and exclude rules, tick / untick items in the preview",
-            "mePrice settings redesigned: enter only 'from' and target per band (no gaps), live checks, curve chart, real mePrice tester, all ±1pp, unsaved warning",
-            "Customer / product DB downloads can save straight into the CSV folder (backup subfolder), Save As or downloads; dated file names, never overwrite",
-            "Reverse pricing “Price ±%” adds tiers by ± % vs band price, each with its own cut or rise; ranges list automatically from actual min / max, cuts and rises banded apart, or cut-only / raise-only",
-            "Each tier shows margin (current → new); auto ranges fit by line amount, never cross band, respect the margin floor and close the gap by 1/4 / half / 3/4 / all; more preview rows fit",
-            "Reverse pricing: new \"📈 Price ±%\" mode moves every row by the same % (e.g. +25%, −10%) from the current or band price; floor protection on by default",
-            "Reverse pricing: new \"🗂 Section Margin\" mode prices each product Section from a target margin (e.g. 1 → 30%, 5 → 15%): price = cost ÷ (1 − margin%)",
-            "CSV folder auto-load has no default password any more: the folder loads on launch; set, change or remove your own in \"📂 Folder sync\"",
-            "Forgot password is now \"Erase & reset\": clears the password and folder link (data and drafts stay), then pick the folder again; user guide adds \"Reverse pricing (◎)\""
+            "Exported quotations and attachments use a shared snapshot. The PDF keeps the delivery schedule at export time. Blank rows stay in standalone drafts and are omitted from exported files."
         ]
     },
     "releaseUrl": "https://github.com/35six7net/quotationapp/releases",
-    "stockVersion": "2026-12-08-001"
+    "stockVersion": "2026-12-08-001",
+    "configVersion": "2026-12-23-001",
+    "ttlSeconds": 300,
+    "pollHiddenSeconds": 1800,
+    "dismissCooldownSeconds": 1800,
+    "hardModalCountdownSec": 10,
+    "company": {
+        "name": "LYRECO (HONG KONG) COMPANY LIMITED",
+        "address": "16/F, 78 Hung To Road, Kwun Tong, Kowloon, Hong Kong",
+        "hotline": "(852) 2946 2233",
+        "fax": "(852) 2754 9866",
+        "customerService": "cs.hk@lyreco.com",
+        "website": "lyreco.hk"
+    },
+    "freight": {
+        "currency": "HKD",
+        "freeThreshold": 200,
+        "standardCharge": 50,
+        "remarkTemplate": "Save exceptions, {CHARGE} {CURRENCY} freight charges are applicable to orders below {THRESHOLD} {CURRENCY}"
+    },
+    "quotation": {
+        "returnDays": 30,
+        "defaultTerms": [
+            "1) Order quantity must be a multiple of the sales unit.",
+            "2) Prices and information are as of order confirmation.",
+            "3) Prices valid for {DAYS} days{VALID_UNTIL}.",
+            "4) Returns accepted within {RETURN_DAYS} days in original, undamaged packaging (except special orders).",
+            "5) Month-end payment terms require advance application and BR copy.",
+            "*Refer to the back page of the Lyreco catalogue for complete Terms & Conditions."
+        ]
+    },
+    "usefulLinks": [
+        {
+            "title": "section 88R",
+            "url": "https://www.ird.gov.hk/chi/tax/ach_index.htm"
+        },
+        {
+            "title": "查找郵寄地址-香港郵政",
+            "url": "https://webapp.hongkongpost.hk/correct_addressing/index.jsp"
+        },
+        {
+            "title": "Lyreco eShop",
+            "url": "https://www.lyreco.com.hk"
+        },
+        {
+            "title": "ciderp",
+            "url": "http://ciderp.com/lyreco/"
+        },
+        {
+            "title": "whatsapp",
+            "url": "https://web.whatsapp.com/"
+        },
+        {
+            "title": "jopdf",
+            "url": "https://www.jopdf.com/"
+        }
+    ],
+    "reportLinks": {
+        "invoiced": "https://app.powerbi.com/groups/me/apps/52ca7f3d-4125-46dc-b497-fe4ac03f1e50/reports/5ac0c14c-6140-4617-b5cf-fd1413f1ae83/ReportSection97374cec0d2297d193b6?experience=power-bi",
+        "ordered": "https://app.powerbi.com/groups/me/apps/52ca7f3d-4125-46dc-b497-fe4ac03f1e50/reports/0638889a-5dcf-40f0-b03c-cb2c1189bb9f/ReportSection97374cec0d2297d193b6?experience=power-bi"
+    },
+    "edm": {
+        "welcome": {
+            "intro": "感謝 貴公司選擇 Lyreco。以下教學影片及簡單步驟可助您盡快開始使用 Lyreco 網上商店訂購，如有任何問題，歡迎隨時聯絡我們。",
+            "videoUrl": "https://www.youtube.com/watch?v=cQrSPzTmfLQ",
+            "videoTitle": "Lyreco HK eShop 使用教學",
+            "steps": "登入網上商店：前往 Lyreco 網上商店（www.lyreco.com.hk 或 lyreco.hk），按右上角人形圖示「登入」，輸入您的登入名稱及密碼。\n搜尋產品：於頂部搜尋列輸入關鍵字或 Lyreco 產品編號，或按左上角產品分類瀏覽，選擇數量後加入購物車；常用產品可加入「我的最愛／我的清單」。\n快速訂購：按頂部「快速訂購」→「快速訂購表格」逐行輸入產品編號及數量；或按「上載訂單」貼上 Excel 內容或匯入 Excel／CSV 檔案（A 欄產品編號、B 欄數量，由第二行開始，不可包含公式），匯入後請檢查有否下架或替換產品。\n檢查購物車：核對產品及數量，如有優惠碼（Promotion Code）可於此輸入；如需內部審批，可「匯出報價」（PDF／Excel），或按「儲存備用」，稍後於「快速訂購 > 暫存訂單」找回。\n結帳：填寫「Your PO Number」（會顯示於發票及送貨單），確認送貨地址（可選擇其他送貨地址，或單次修改同一大廈內的樓層），並按需要選擇送貨安排，然後確認訂單。\n完成訂購：畫面會顯示訂單號碼，並可以電郵傳送訂單詳情；如 貴公司設有批核人，訂單須經批核後方正式生效。其後可於右上角帳戶選單「訂單記錄」查看訂單，及於「我的文檔」下載發票、帳單及已簽收送貨單副本。\n需要協助：致電客戶服務熱線 2946 2233、電郵 cs.hk@lyreco.com，或於 Lyreco 客戶支援中心使用即時對話。",
+            "helpLinks": "如何搜索產品？ | https://help.lyreco.com/hc/zh-hk/articles/36183049106961\n我如何快速下單？ | https://help.lyreco.com/hc/zh-hk/articles/36129529290641\n我可以為我的訂單指定送貨日期嗎？ | https://help.lyreco.com/hc/zh-hk/articles/36182975060625\n送貨及追蹤貨品 | https://help.lyreco.com/hc/zh-hk/categories/21917233067409\n發票及付款 | https://help.lyreco.com/hc/zh-hk/categories/21917294076817",
+            "helpCenterUrl": "https://help.lyreco.com/hc/zh-hk"
+        },
+        "holidayTemplates": {
+            "cny": {
+                "title": "農曆新年假期送貨及服務安排",
+                "intro": "農曆新年將至，為確保 貴公司於假期前後的訂單能順利送達，敬請留意以下送貨及服務安排，並請提早訂購所需物品。",
+                "schedule": "__月__日（星期__）| 假期前最後截單日（下午 3 時前）\n__月__日（星期__）| 假期前最後送貨日\n__月__日 至 __月__日 | 暫停送貨及客戶服務\n__月__日（星期__）| 恢復正常送貨及服務",
+                "note": "* 假期前後訂單量較多，送貨時間或會稍有延遲，敬請見諒。如有查詢，請聯絡您的銷售代表。"
+            },
+            "xmas": {
+                "title": "聖誕及新年假期送貨安排",
+                "intro": "聖誕及新年假期將至，敬請留意以下送貨及服務安排，並請提早訂購所需物品。",
+                "schedule": "12月__日（星期__）| 聖誕假期前最後截單日（下午 3 時前）\n12月25日 至 12月26日 | 公眾假期，暫停送貨\n12月__日（星期__）| 新年假期前最後截單日\n1月1日 | 公眾假期，暫停送貨\n1月2日 | 恢復正常送貨",
+                "note": "* 如有查詢，請聯絡您的銷售代表。"
+            },
+            "easter": {
+                "title": "復活節假期送貨安排",
+                "intro": "復活節假期將至，敬請留意以下送貨及服務安排。",
+                "schedule": "__月__日（星期__）| 假期前最後截單日（下午 3 時前）\n__月__日 至 __月__日 | 公眾假期，暫停送貨\n__月__日（星期__）| 恢復正常送貨",
+                "note": "* 如有查詢，請聯絡您的銷售代表。"
+            }
+        },
+        "promo": {
+            "defaultHow": "於 Lyreco 網上商店結帳前，在購物車「Promotion Code」欄輸入優惠碼。"
+        }
+    },
+    "customerTypes": [
+        {
+            "value": "corporate",
+            "labelZh": "企業",
+            "labelEn": "Corporate",
+            "langKey": "corporate",
+            "terms": {
+                "remarks": "Delivery: Typically next working day; some areas 2-3 working days depending on routing and traffic. \nDelivery window 09:00-18:00; morning/afternoon slot follows daily logistics planning.\nVolume discounts available for bulk orders.\nPrices and availability depend on stock; discontinued items or free gifts are while stocks last. We aim to keep prices unchanged during the validity period; if adjustments are needed we will notify promptly.\n",
+                "paymentTerm": "60 Days",
+                "validDays": 45
+            }
+        },
+        {
+            "value": "school",
+            "labelZh": "學校",
+            "labelEn": "School",
+            "langKey": "school",
+            "terms": {
+                "remarks": "Delivery: Typically next working day; some areas 2-3 working days depending on routing and traffic. \nDelivery window 09:00-18:00; morning/afternoon slot follows daily logistics planning.\nEducational institution discount applied.\nPrices and availability depend on stock; discontinued items or free gifts are while stocks last. We aim to keep prices unchanged during the validity period; if adjustments are needed we will notify promptly.\n",
+                "paymentTerm": "30 Days",
+                "validDays": 60
+            }
+        },
+        {
+            "value": "government",
+            "labelZh": "政府",
+            "labelEn": "Government",
+            "langKey": "government",
+            "terms": {
+                "remarks": "Delivery: As specified in tender requirements\nPrices and availability depend on stock; discontinued items or free gifts are while stocks last. We aim to keep prices unchanged during the validity period; if adjustments are needed we will notify promptly.\nCompliant with government procurement guidelines.\n",
+                "paymentTerm": "90 Days",
+                "validDays": 90
+            }
+        },
+        {
+            "value": "standard",
+            "labelZh": "標準客戶",
+            "labelEn": "Standard Customer",
+            "langKey": "standardCustomer",
+            "terms": {
+                "remarks": "Delivery: Typically next working day; some areas 2-3 working days depending on routing and traffic. \nDelivery window 09:00-18:00; morning/afternoon slot follows daily logistics planning.\nPrices and availability depend on stock; discontinued items or free gifts are while stocks last. We aim to keep prices unchanged during the validity period; if adjustments are needed we will notify promptly.\n",
+                "paymentTerm": "30 Days",
+                "validDays": 30
+            }
+        }
+    ],
+    "paymentTerms": [
+        {
+            "value": "30 Days",
+            "labelZh": "30 天",
+            "labelEn": "30 Days",
+            "langKey": "thirtyDays"
+        },
+        {
+            "value": "60 Days",
+            "labelZh": "60 天",
+            "labelEn": "60 Days",
+            "langKey": "sixtyDays"
+        },
+        {
+            "value": "90 Days",
+            "labelZh": "90 天",
+            "labelEn": "90 Days",
+            "langKey": "ninetyDays"
+        },
+        {
+            "value": "Cheque on Delivery",
+            "labelZh": "貨到付款",
+            "labelEn": "Cheque on Delivery",
+            "langKey": "chequeOnDelivery"
+        },
+        {
+            "value": "Month-end payment",
+            "labelZh": "月結付款",
+            "labelEn": "Month-end payment",
+            "langKey": "monthEndPayment"
+        }
+    ],
+    "formTypes": [
+        "QUOTATION",
+        "Proforma Invoice",
+        "Invoice",
+        "Purchasing Order",
+        "Sample Order",
+        "Delivery Note"
+    ],
+    "deliveryTerms": {
+        "complete": "One-time completed order delivery: All items in this order must be delivered together in a single delivery. Partial deliveries are not accepted.",
+        "advanceCall": "Advance call: Please call the receiving contact about 30 minutes before arrival.",
+        "noHoliday": "Sundays / public holidays: No delivery on Sundays or public holidays.",
+        "goodsLift": "Goods lift: Goods lift / loading bay available; please use it for delivery.",
+        "noGoodsLift": "No goods lift: Passenger lift only; please use a compact trolley or carry by hand.",
+        "buildingAccess": "Building access: Driver / vehicle registration with building management is required before delivery.",
+        "parking": "Parking: Limited loading / unloading space nearby; please allow extra time.",
+        "chop": "Proof of delivery: Delivery note must be signed and stamped with the company chop.",
+        "inspect": "Inspection on delivery: Please check quantity and condition together with the receiver upon delivery.",
+        "unpack": "Unpacking: Please unpack the goods and take away all packaging materials.",
+        "installation": "Installation: Machine installation / set-up to be arranged with the customer on the delivery day."
+    },
+    "deliveryInstructions": {
+        "opening": "Opening / receiving hours:",
+        "lunch": "Lunch hours:",
+        "days": "Delivery days:",
+        "location": "Delivery location:",
+        "contact": "Receiving contact:",
+        "stairs": "Stair access:"
+    },
+    "emailExport": {
+        "defaults": {
+            "includeRemarks": true,
+            "includeDefaultFreightRemark": false,
+            "includeDefaultTerms": false,
+            "includeCategory": true,
+            "includeDeliveryTerms": true,
+            "includeSummary": true
+        }
+    },
+    "coffeeSubscription": {
+        "beanKeywords": [
+            "bean",
+            "beans",
+            "lavazza",
+            "kimbo",
+            "illy",
+            "pdo",
+            "delonghi",
+            "cupping room",
+            "1kg",
+            "500g",
+            "250g"
+        ],
+        "beanBrands": [
+            "cupping room"
+        ],
+        "beanChiKeywords": [
+            "咖啡豆"
+        ],
+        "capsuleKeywords": [
+            "capsule",
+            "starbucks",
+            "illy",
+            "nespresso",
+            "dolce gusto",
+            "lavazza capsule",
+            "illy capsule",
+            "nescafe capsule",
+            "l'or capsule",
+            "lor capsule"
+        ],
+        "excludeKeywords": [
+            "filter",
+            "cup",
+            "stirrer",
+            "lid",
+            "sleeve",
+            "paper",
+            "bag",
+            "sugar",
+            "creamer",
+            "milk",
+            "water",
+            "tea",
+            "hot chocolate",
+            "accessory",
+            "machine",
+            "equipment",
+            "cleaner",
+            "detergent",
+            "powder",
+            "spoon",
+            "stick",
+            "tray",
+            "holder",
+            "rack",
+            "bin",
+            "basket",
+            "dispenser",
+            "napkin",
+            "tissue",
+            "plastic",
+            "glass",
+            "bottle",
+            "can",
+            "box",
+            "carton",
+            "pack",
+            "set",
+            "kit",
+            "gift",
+            "voucher",
+            "coupon",
+            "sample",
+            "trial",
+            "event",
+            "fruit",
+            "snack",
+            "food",
+            "biscuit",
+            "cookie",
+            "cake",
+            "candy",
+            "sweet",
+            "chocolate"
+        ],
+        "recommendExcludeKeywords": [
+            "machine",
+            "equipment",
+            "cleaner",
+            "detergent",
+            "powder",
+            "spoon",
+            "stick",
+            "tray",
+            "holder",
+            "rack",
+            "bin",
+            "basket",
+            "dispenser",
+            "napkin",
+            "tissue",
+            "plastic",
+            "glass",
+            "bottle",
+            "can",
+            "box",
+            "carton",
+            "set",
+            "kit",
+            "gift",
+            "voucher",
+            "coupon",
+            "sample",
+            "trial",
+            "event",
+            "fruit",
+            "snack",
+            "food",
+            "biscuit",
+            "cookie",
+            "cake",
+            "candy",
+            "sweet",
+            "chocolate"
+        ]
+    },
+    "solution": {
+        "previewMonths": 12
+    },
+    "pricing": {
+        "targetMargin": {
+            "min": 15,
+            "max": 70
+        },
+        "tiers": [
+            {
+                "min": 10,
+                "max": null,
+                "pct": -8
+            },
+            {
+                "min": 0,
+                "max": 10,
+                "pct": -3
+            },
+            {
+                "min": null,
+                "max": -10,
+                "pct": 3
+            }
+        ]
+    },
+    "productCategories": [
+        "Breakfast",
+        "Cake & Biscuit",
+        "Candy & Chocolate",
+        "Chips & Crisps",
+        "Dairy",
+        "Drinks",
+        "Energy Bar",
+        "Frozen",
+        "Nuts, Dried Fruits & Seaweed",
+        "Other Snacks",
+        "Pantry Supplies",
+        "Tea",
+        "Office Supplies"
+    ],
+    "companyShortMap": [],
+    "announcement": {
+        "enabled": false,
+        "type": "info",
+        "title": "",
+        "message": "",
+        "startDate": "",
+        "endDate": ""
+    },
+    "features": {
+        "snackPackage": true,
+        "coffeeSubscription": true,
+        "edm": true,
+        "salesHistory": true,
+        "splitInvoice": true
+    }
 }
