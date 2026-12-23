@@ -60,7 +60,7 @@
     },
     "releaseUrl": "https://github.com/35six7net/quotationapp/releases",
     "stockVersion": "2026-12-08-001",
-    "configVersion": "2026-12-23-001",
+    "configVersion": "2026-12-23-002",
     "ttlSeconds": 300,
     "pollHiddenSeconds": 1800,
     "dismissCooldownSeconds": 1800,
