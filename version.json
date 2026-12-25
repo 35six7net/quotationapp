@@ -427,12 +427,12 @@
     ],
     "companyShortMap": [],
     "announcement": {
-        "enabled": false,
+        "enabled": true,
         "type": "info",
-        "title": "",
-        "message": "",
-        "startDate": "",
-        "endDate": ""
+        "title": "Testing",
+        "message": "Closed testing",
+        "startDate": "2026-12-26",
+        "endDate": "2026-12-27"
     },
     "features": {
         "snackPackage": true,
