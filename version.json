@@ -1,8 +1,8 @@
 {
     "$schema": "./version.schema.json",
-    "appVersion": "1.5.93",
-    "buildId": "2026-12-25-mobile-pricing-fixes",
-    "buildTime": "2026-12-25T07:35:13Z",
+    "appVersion": "1.5.94",
+    "buildId": "2026-12-25-error-notices-security",
+    "buildTime": "2026-12-25T08:36:14Z",
     "productsVersion": "2026-12-08-001",
     "productDatabase": {
         "availableThrough": "12-2026",
@@ -24,32 +24,24 @@
     "channel": "stable",
     "releaseNotes": {
         "zh-HK": [
-            "手機版：手指喺頁面任何位置都可以上下拉動。工具列只留常用掣，其他功能放入「更多」；公司、客戶等資料卡預設摺埋。",
-            "手機版撳「新增」會直接打開搜尋，揀貨後先加入報價。產品卡可以用「−／＋」改數量，撳錯可以復原。",
-            "冇成本嘅貨品唔再顯示 100% 利潤率，會標示「冇 cost」或「未填成本」。整體利潤率可能因此低咗；自訂項目真係冇成本，可以輸入 0 確認。",
-            "喺報價改單價或描述只影響嗰一行，唔會再改到產品庫。曾經改價後再加入同一件貨嘅舊報價，建議核對單價。",
-            "反推定價嘅「目標總額」會計埋免運費門檻，預計總額同套用後一致。以前用自動運費時，結果可能同目標相差一筆運費。",
-            "Credit Note、Re-invoice 同 Split Invoice 漏填 SAP code 嘅行，只要有金額都會保留，明細同總額一致。",
-            "Split Invoice 可以填發票總額，拆分金額唔同會即時顯示相差幾多。",
-            "收據會列出運費、折扣、稅項、押金同附加費，唔再印出冇計入總額嘅行。產品型錄 PDF 嘅間距亦已修正。",
-            "草稿會連定期訂單設定同改過嘅送貨日期一齊儲存。每月兩次嘅訂單揀 28 號，都會保持每月兩次。",
-            "瀏覽器空間不足或者圖片載入唔到時會清楚提示，唔會再顯示已成功儲存。",
-            "匯出檔名縮短為「類型_公司簡稱_日期_編號」，完整編號仍然喺文件入面。",
-            "深色模式同英文介面涵蓋更多視窗，揀咗英文後重新整理亦會保留。公司網絡擋住外部程式庫時，開頁唔會再卡住，並會提示受影響嘅功能。"
+            "PDF 有產品圖片載入唔到，匯出後會列出貨號。QR Code、公司標誌或備註圖片加唔到，亦會提示。",
+            "讀唔到你上載嘅產品資料時，會提示重新上載同核對單價，唔會再靜靜轉用平台預設資料。",
+            "讀唔到草稿或備份時會講明，唔會再當成冇草稿。",
+            "更新產品 CSV 後，如果報價單嘅單價更新唔到，會提示逐行核對。",
+            "Solution 嘅「預覽範圍 N 個月」改完會儲存；喺預覽結果改月數會即時重新計算。",
+            "意外錯誤會講明點處理，唔會重複彈出，英文介面亦會顯示英文。",
+            "加強安全：平台只會執行自己嘅程式。",
+            "如果你由 v1.5.92 或之前更新：冇成本嘅貨品唔再計做 100% 利潤率，整體利潤率可能低咗。曾經改價後再加入同一件貨嘅舊報價，建議核對單價。"
         ],
         "en": [
-            "Mobile: scroll by dragging anywhere on the page. The toolbar keeps only the common buttons and the rest are under More. Company and customer cards start collapsed.",
-            "Mobile: Add opens search straight away and adds the item once you pick it. Change quantity with −/+ on the product card, and undo if needed.",
-            "Items without a cost no longer show a 100% margin and are flagged instead, so the overall margin may be lower. For a custom item with no cost, enter 0 to confirm.",
-            "Editing a price or description now changes only that row, not the product database. Please check prices in older quotes where the same item was added again after an edit.",
-            "Target grand total now allows for the free delivery threshold, and the preview matches the result. With automatic delivery charges it could previously be off by the charge.",
-            "Credit note, re-invoice and split invoice requests now keep rows that have an amount but no SAP code, so the lines match the total.",
-            "Split invoice: enter the invoice amount to see at once how far the split total is from it.",
-            "Receipts now list delivery, discount, tax, deposit and surcharge, and leave out rows not in the total. Spacing in the product catalogue PDF is also fixed.",
-            "Drafts now keep scheduled order settings and any delivery dates you moved. Twice-monthly orders that use the 28th stay twice a month.",
-            "You now get a clear warning when browser storage is full or an image cannot be loaded, instead of a success message.",
-            "Export file names are shorter: type, short company name, date and number. The full number is still in the document.",
-            "Dark mode and the English interface cover more windows, and English now stays on after a refresh. If your network blocks outside libraries, the page still opens quickly and tells you what is affected."
+            "If a product picture cannot be loaded for a PDF, its item code is listed after export. A missing QR code, company logo or remark image is also reported.",
+            "If your uploaded product data cannot be read, you are asked to upload it again and check the prices, instead of the platform default being used without notice.",
+            "If a draft or backup cannot be read, the message now says so, instead of saying there is no draft.",
+            "If prices in the quote cannot be refreshed after a product CSV update, you are asked to check each row.",
+            "The Solution preview range (months) is now saved, and changing it in the preview result recalculates straight away.",
+            "Unexpected errors now say what to do, no longer pile up, and appear in English when the interface is in English.",
+            "Security: the platform now runs only its own scripts.",
+            "Updating from v1.5.92 or earlier: items without a cost no longer count as a 100% margin, so the overall margin may be lower. Please check prices in older quotes where the same item was added again after a price edit."
         ]
     },
     "releaseUrl": "https://github.com/35six7net/quotationapp/releases",
