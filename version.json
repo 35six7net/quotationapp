@@ -429,10 +429,10 @@
     "announcement": {
         "enabled": false,
         "type": "info",
-        "title": "Testing",
-        "message": "Closed testing",
-        "startDate": "2026-12-26",
-        "endDate": "2026-12-27"
+        "title": "",
+        "message": "",
+        "startDate": "",
+        "endDate": ""
     },
     "features": {
         "snackPackage": true,
