@@ -427,7 +427,7 @@
     ],
     "companyShortMap": [],
     "announcement": {
-        "enabled": true,
+        "enabled": false,
         "type": "info",
         "title": "Testing",
         "message": "Closed testing",
