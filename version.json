@@ -1,8 +1,8 @@
 {
     "$schema": "./version.schema.json",
-    "appVersion": "1.5.94",
-    "buildId": "2026-12-25-error-notices-security",
-    "buildTime": "2026-12-25T08:36:14Z",
+    "appVersion": "1.5.95",
+    "buildId": "2026-12-26-margin-kpi-targets",
+    "buildTime": "2026-12-25T21:40:57Z",
     "productsVersion": "2026-12-08-001",
     "productDatabase": {
         "availableThrough": "12-2026",
@@ -24,30 +24,30 @@
     "channel": "stable",
     "releaseNotes": {
         "zh-HK": [
-            "PDF 有產品圖片載入唔到，匯出後會列出貨號。QR Code、公司標誌或備註圖片加唔到，亦會提示。",
-            "讀唔到你上載嘅產品資料時，會提示重新上載同核對單價，唔會再靜靜轉用平台預設資料。",
-            "讀唔到草稿或備份時會講明，唔會再當成冇草稿。",
-            "更新產品 CSV 後，如果報價單嘅單價更新唔到，會提示逐行核對。",
-            "Solution 嘅「預覽範圍 N 個月」改完會儲存；喺預覽結果改月數會即時重新計算。",
-            "意外錯誤會講明點處理，唔會重複彈出，英文介面亦會顯示英文。",
-            "加強安全：平台只會執行自己嘅程式。",
-            "如果你由 v1.5.92 或之前更新：冇成本嘅貨品唔再計做 100% 利潤率，整體利潤率可能低咗。曾經改價後再加入同一件貨嘅舊報價，建議核對單價。"
+            "整體利潤率而家會扣埋整單折扣，所以有折扣嘅報價會顯示低咗。價錢冇變，只係以前顯示得太高。",
+            "總計一定等於各項明細相加。有折扣、稅、訂金或附加費嘅舊報價，總計可能差 1 仙。",
+            "PDF 同 HTML 報價單嘅訂金會顯示減號。",
+            "反推定價嘅「目標利潤率」改為折扣後計，同報價摘要一致。",
+            "MTD 利潤率分析：目前報價改用折扣後貨品銷售額加運費，唔再計稅、訂金同附加費。",
+            "Monthly Target Table：撳月份就可以逐月填各 Sales Area 目標，舊目標會保留。季度同年度分拆表亦會顯示達成率。",
+            "「剩餘工作日」會顯示計算日期範圍；全月工作日同日曆唔同會提示。修正跨月同跨年時沿用舊日數。",
+            "使用教學加入利潤率計法、KPI 計法同 Monthly Target Table 說明。"
         ],
         "en": [
-            "If a product picture cannot be loaded for a PDF, its item code is listed after export. A missing QR code, company logo or remark image is also reported.",
-            "If your uploaded product data cannot be read, you are asked to upload it again and check the prices, instead of the platform default being used without notice.",
-            "If a draft or backup cannot be read, the message now says so, instead of saying there is no draft.",
-            "If prices in the quote cannot be refreshed after a product CSV update, you are asked to check each row.",
-            "The Solution preview range (months) is now saved, and changing it in the preview result recalculates straight away.",
-            "Unexpected errors now say what to do, no longer pile up, and appear in English when the interface is in English.",
-            "Security: the platform now runs only its own scripts.",
-            "Updating from v1.5.92 or earlier: items without a cost no longer count as a 100% margin, so the overall margin may be lower. Please check prices in older quotes where the same item was added again after a price edit."
+            "Overall margin now takes off the quote discount, so discounted quotes show a lower margin. Prices have not changed; the old figure was too high.",
+            "The grand total always equals the lines above it. Older quotes with a discount, tax, deposit or extra charge may differ by 1 cent.",
+            "The deposit is shown with a minus sign on the PDF and HTML quotation.",
+            "Reverse pricing: “Target margin” is now the margin after discount, the same as in the summary.",
+            "MTD margin analysis: the current quote counts as goods sales after discount plus freight, without tax, deposit or extra charges.",
+            "Monthly Target Table: click a month to set its Sales Area targets; existing targets are kept. Quarter and year tables by Sales Area show the achievement too.",
+            "Remaining working days now show the dates they cover, with a warning if the month total differs from the calendar. Old day counts no longer carry over to a new month or year.",
+            "The user guide now explains the margin, the KPI method and the Monthly Target Table."
         ]
     },
     "releaseUrl": "https://github.com/35six7net/quotationapp/releases",
+    "ttlSeconds": 300,
     "stockVersion": "2026-12-08-001",
     "configVersion": "2026-12-23-002",
-    "ttlSeconds": 300,
     "pollHiddenSeconds": 1800,
     "dismissCooldownSeconds": 1800,
     "hardModalCountdownSec": 10,
